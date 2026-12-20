@@ -5,7 +5,7 @@
 <br/>
 <br/>
 
-$\Large\color{#E2B0BF}\textsf{\textbf{Waifu}$
+$\Large\color{#E2B0BF}\textsf{\textbf{Waifu}}$
 #
 <br/>
 <img src="https://img.shields.io/badge/Python-3766AB?style=for-the-badge&logo=Python&logoColor=white">
